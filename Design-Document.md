@@ -1,42 +1,42 @@
 Welcome to the GoalsApp wiki!
 # TrackGoal
-This app would help you to define one goal at a day and focus on only accomplishing that goal at the end of the day.
-​
-## Audiance
-People who wants to accomplish one goal every day. The importance is to accomplish the goal every day and keep track on it.
+This app would help you to define one goal each day and focus on only accomplishing that goal at the end of the day.
+
+## Audience
+People who want to accomplish one goal every day. The important thing is to accomplish the daily goal and keep track of their progress.
 
 
 ## Experience
-The user will see categories on the first page. Like "helth", "work", "habits", "sports" etc. When they click on the category they would be asked "what's your goal today?". On the same page there will be the calender button where you can see if you accomplished your goal that day.
-​
+The user will see categories on the first page. Like "health, "work", "habits", "sports", etc. When users click on the category they would be asked, "what's your goal today?". On the same page, there will be a calendar button where they can see if they accomplished their goal that day.
+
 # Technical
 ## Models
 There would be three models. 
 Category
 Goal
-Calender
-​
+Calendar
+
 ## Views
 There would be three views. 
 Categories
 Goal
-Calender
-​
+Calendar
+
 ## Controllers
 CollectionViewController for the categories
 ViewController for the goal
-ViewController for the calender
-​
+ViewController for the calendar
+
 ## Other
 
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-Finnish the segues and the controllers. 
+Finish the segues and the controllers. 
 
 ​
 ## Week 5 - Finish Features
-Add the calender
+Add the calendar.
 
 ​
 ## Week 6 - Polish
