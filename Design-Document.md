@@ -1,6 +1,6 @@
 Welcome to the GoalsApp wiki!
 # TrackGoal
-
+This app would help you to define one goal at a day and focus on only accomplishing that goal at the end of the day.
 ​
 ## Audiance
 People who wants to accomplish one goal every day. The importance is to accomplish the goal every day and keep track on it.
