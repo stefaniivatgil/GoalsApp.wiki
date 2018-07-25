@@ -1,10 +1,11 @@
 Welcome to the GoalsApp wiki!
-# My App Name
-Track your goal
+# TrackGoal
+
 ​
-## Audience
+## Audiance
 People who wants to accomplish one goal every day. The importance is to accomplish the goal every day and keep track on it.
-​
+
+
 ## Experience
 The user will see categories on the first page. Like "helth", "work", "habits", "sports" etc. When they click on the category they would be asked "what's your goal today?". On the same page there will be the calender button where you can see if you accomplished your goal that day.
 ​
